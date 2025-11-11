@@ -1,2 +1,2 @@
 # karabiner-elements
-Layer keys by Ensue and Kana key for Karabiner-Elements
+Layer keys by Eisuu and Kana key for Karabiner-Elements
